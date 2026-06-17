@@ -1,0 +1,17 @@
+# Cache
+__pycache__/
+*.pyc
+
+# Local secrets & configs
+config.py
+.streamlit/secrets.toml
+.env
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# OS specific files
+.DS_Store
+Thumbs.db
